@@ -1,0 +1,9 @@
+torch>=1.12
+pandas>=1.5
+numpy>=1.23
+lifelines>=0.27
+scikit-learn>=1.1
+scikit-survival>=0.22
+matplotlib>=3.6
+seaborn>=0.12
+joblib>=1.2

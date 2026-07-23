@@ -1,0 +1,22 @@
+# Data files
+*.csv
+*.npy
+*.pt
+*.pth
+
+# Slurm outputs
+slurm_*.out
+slurm_*.err
+
+# Cache files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
